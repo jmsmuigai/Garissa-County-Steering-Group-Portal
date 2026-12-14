@@ -1,10 +1,10 @@
 {
- "issued": "2026-12-14T00:34+03:00",
+ "issued": "2026-12-14T17:02+03:00",
  "level": "WATCH",
  "headline": {
-  "en": "WATCH: The rains reached Garissa on the night of Thursday 12 November. 5 mm fell on Garissa in the last 3 days (8 mm on 2 Dec). The River Tana is rising – flow is 2.2× its dry early-October level. Indicative Garissa gauge ~3.78 m now, ~3.95 m by 15 Dec (wettest run 6.26 m).",
-  "sw": "WATCH: Mvua zilifika Garissa usiku wa Alhamisi 12 Novemba. Mvua ya mm 5 imenyesha Garissa siku 3 zilizopita. Mto Tana unazidi kupanda – kiwango cha kipimo cha Garissa kinakadiriwa mita 3.78 sasa na mita 3.95 kufikia 15 Dec.",
-  "so": "WATCH: Roobabku waxay gaareen Garissa habeenkii Khamiista 12 Nofeembar. 5 mm roob ah ayaa ka da'ay Garissa 3dii maalmood ee la soo dhaafay. Webiga Tana wuu sii kacayaa – cabbirka Garissa qiyaastii 3.78 m hadda, 3.95 m ilaa 15 Dec."
+  "en": "WATCH: The rains reached Garissa on the night of Thursday 12 November. 5 mm fell on Garissa in the last 3 days (8 mm on 2 Dec). The River Tana is rising – flow is 2.2× its dry early-October level. Indicative Garissa gauge ~3.78 m now, ~3.78 m by 14 Dec (wettest run 5.69 m).",
+  "sw": "WATCH: Mvua zilifika Garissa usiku wa Alhamisi 12 Novemba. Mvua ya mm 5 imenyesha Garissa siku 3 zilizopita. Mto Tana unazidi kupanda – kiwango cha kipimo cha Garissa kinakadiriwa mita 3.78 sasa na mita 3.78 kufikia 14 Dec.",
+  "so": "WATCH: Roobabku waxay gaareen Garissa habeenkii Khamiista 12 Nofeembar. 5 mm roob ah ayaa ka da'ay Garissa 3dii maalmood ee la soo dhaafay. Webiga Tana wuu sii kacayaa – cabbirka Garissa qiyaastii 3.78 m hadda, 3.78 m ilaa 14 Dec."
  },
  "actions": [
   "Riverine farmers: move pumps, generators and livestock off the floodplain now – do not wait for the river to reach 4 m.",
@@ -72,14 +72,14 @@
     0.0,
     0.0,
     0.0,
-    0.1,
-    0.4,
-    2.1,
+    0.5,
+    0.8,
+    1.8,
+    2.7,
+    1.2,
     0.0,
-    0.6,
-    0.0,
-    0.6,
-    33.4
+    1.2,
+    5.2
    ],
    "dadaab": [
     3.2,
@@ -105,14 +105,14 @@
     0.0,
     0.0,
     0.0,
+    0.1,
     0.5,
     0.9,
-    2.4,
+    0.3,
+    1.2,
     0.0,
     0.6,
-    0.0,
-    0.0,
-    14.0
+    13.4
    ],
    "hulugho": [
     4.0,
@@ -136,16 +136,16 @@
     5.9,
     0.2,
     0.4,
-    0.3,
+    0.6,
     0.0,
-    5.8,
-    1.5,
-    1.8,
-    0.3,
+    0.6,
+    2.6,
     1.8,
     0.0,
-    6.6,
-    12.6
+    3.6,
+    0.6,
+    1.8,
+    7.2
    ],
    "masalani": [
     2.7,
@@ -171,14 +171,14 @@
     0.4,
     0.0,
     0.0,
-    1.9,
-    0.0,
+    1.1,
+    1.1,
     0.6,
+    0.9,
+    1.2,
     0.0,
-    0.0,
-    0.6,
-    1.8,
-    9.0
+    7.8,
+    4.8
    ],
    "bura": [
     2.5,
@@ -202,16 +202,16 @@
     2.7,
     9.1,
     0.9,
-    0.2,
     0.0,
-    3.4,
-    1.3,
-    1.8,
-    0.6,
-    0.6,
+    0.0,
+    0.9,
+    0.7,
     1.2,
-    1.2,
-    14.4
+    0.3,
+    0.6,
+    0.0,
+    3.0,
+    12.0
    ],
    "modogashe": [
     1.8,
@@ -237,14 +237,14 @@
     0.0,
     0.0,
     0.0,
+    0.0,
+    0.8,
+    1.8,
+    9.9,
+    1.5,
+    0.0,
     0.2,
-    0.4,
-    6.3,
-    1.7,
-    1.6,
-    2.4,
-    0.6,
-    9.8
+    2.2
    ],
    "embu": [
     1.0,
@@ -269,15 +269,15 @@
     2.7,
     1.2,
     0.0,
-    1.5,
-    2.1,
-    4.2,
-    3.3,
-    3.9,
-    0.6,
-    5.4,
+    0.0,
+    0.1,
+    3.2,
+    4.0,
+    8.9,
+    0.1,
     1.2,
-    2.2
+    1.2,
+    4.0
    ],
    "meru": [
     5.9,
@@ -302,15 +302,15 @@
     6.4,
     0.0,
     0.0,
-    0.5,
-    2.0,
-    4.3,
-    8.4,
-    7.2,
-    1.8,
-    18.6,
+    0.0,
+    0.7,
+    5.4,
+    8.9,
+    4.8,
     4.2,
-    9.8
+    5.4,
+    3.0,
+    14.8
    ],
    "nyeri": [
     2.5,
@@ -335,15 +335,15 @@
     0.9,
     0.5,
     0.0,
-    0.0,
-    2.3,
-    2.1,
-    11.4,
-    5.4,
-    1.2,
-    12.0,
-    7.2,
-    12.8
+    0.1,
+    1.9,
+    5.2,
+    9.4,
+    7.1,
+    0.6,
+    12.2,
+    5.8,
+    15.0
    ],
    "masinga": [
     6.3,
@@ -370,13 +370,13 @@
     0.0,
     0.0,
     0.0,
-    3.1,
-    6.5,
-    7.4,
+    2.5,
+    3.7,
+    13.1,
+    1.5,
     1.2,
-    4.8,
-    1.2,
-    5.6
+    0.6,
+    3.0
    ],
    "nanyuki": [
     2.0,
@@ -402,12 +402,12 @@
     0.0,
     0.0,
     0.0,
-    0.1,
-    0.6,
-    3.6,
-    2.1,
+    0.0,
+    1.3,
     1.2,
-    3.0,
+    17.4,
+    0.6,
+    1.2,
     2.4,
     3.0
    ]
@@ -422,8 +422,8 @@
     "last72": 5.2,
     "last7d": 9.7,
     "last21d": 31.7,
-    "next3d": 0.1,
-    "next10d": 37.2,
+    "next3d": 0.5,
+    "next10d": 13.4,
     "max_day": [
      8.3,
      "2026-12-02"
@@ -438,8 +438,8 @@
     "last72": 2.6,
     "last7d": 5.7,
     "last21d": 30.3,
-    "next3d": 0.5,
-    "next10d": 18.4,
+    "next3d": 0.1,
+    "next10d": 17.0,
     "max_day": [
      12.6,
      "2026-12-02"
@@ -454,8 +454,8 @@
     "last72": 6.5,
     "last7d": 22.3,
     "last21d": 58.4,
-    "next3d": 6.1,
-    "next10d": 30.7,
+    "next3d": 1.2,
+    "next10d": 18.8,
     "max_day": [
      11.4,
      "2026-12-09"
@@ -470,8 +470,8 @@
     "last72": 8.0,
     "last7d": 21.2,
     "last21d": 42.5,
-    "next3d": 1.9,
-    "next10d": 13.9,
+    "next3d": 1.1,
+    "next10d": 17.5,
     "max_day": [
      7.6,
      "2026-12-07"
@@ -486,8 +486,8 @@
     "last72": 12.7,
     "last7d": 19.6,
     "last21d": 40.0,
-    "next3d": 3.6,
-    "next10d": 24.7,
+    "next3d": 0.9,
+    "next10d": 18.7,
     "max_day": [
      10.9,
      "2026-12-02"
@@ -502,8 +502,8 @@
     "last72": 5.6,
     "last7d": 6.1,
     "last21d": 38.6,
-    "next3d": 0.2,
-    "next10d": 23.0,
+    "next3d": 0,
+    "next10d": 16.4,
     "max_day": [
      8.9,
      "2026-12-02"
@@ -518,8 +518,8 @@
     "last72": 6.0,
     "last7d": 16.0,
     "last21d": 29.8,
-    "next3d": 3.6,
-    "next10d": 24.4,
+    "next3d": 0.1,
+    "next10d": 22.7,
     "max_day": [
      3.0,
      "2026-12-08"
@@ -534,8 +534,8 @@
     "last72": 13.8,
     "last7d": 34.4,
     "last21d": 86.0,
-    "next3d": 2.5,
-    "next10d": 56.8,
+    "next3d": 0.7,
+    "next10d": 47.2,
     "max_day": [
      9.0,
      "2026-12-07"
@@ -550,8 +550,8 @@
     "last72": 4.7,
     "last7d": 20.1,
     "last21d": 53.0,
-    "next3d": 2.3,
-    "next10d": 54.4,
+    "next3d": 2.0,
+    "next10d": 57.3,
     "max_day": [
      7.3,
      "2026-12-09"
@@ -567,7 +567,7 @@
     "last7d": 46.0,
     "last21d": 71.9,
     "next3d": 0,
-    "next10d": 29.8,
+    "next10d": 25.6,
     "max_day": [
      13.8,
      "2026-12-11"
@@ -582,8 +582,8 @@
     "last72": 8.9,
     "last7d": 12.4,
     "last21d": 29.3,
-    "next3d": 0.1,
-    "next10d": 16.0,
+    "next3d": 0,
+    "next10d": 27.1,
     "max_day": [
      7.1,
      "2026-12-11"
@@ -591,7 +591,7 @@
    }
   },
   "catchment_last7d": 29.1,
-  "catchment_next10d": 41.4,
+  "catchment_next10d": 38.2,
   "garissa_state": "DRY"
  },
  "river": {
@@ -601,37 +601,28 @@
   ],
   "q_now": 144.2,
   "q_7days_ago": 123.2,
-  "q_baseline_early_oct": 65.5,
+  "q_baseline_early_oct": 66.9,
   "ratio_to_baseline": 2.2,
   "trend": "rising",
   "pct_change_7d": 17,
   "indicative_stage_now": 3.78,
   "indicative_level_now": "WATCH",
   "peak_median": {
-   "date": "2026-12-15",
-   "q": 157.5,
-   "stage": 3.95,
+   "date": "2026-12-14",
+   "q": 144.2,
+   "stage": 3.78,
    "level": "WATCH"
   },
   "peak_wettest": {
-   "date": "2026-12-27",
-   "q": 557.5,
-   "stage": 6.26,
-   "level": "EMERGENCY"
+   "date": "2026-12-28",
+   "q": 404.5,
+   "stage": 5.69,
+   "level": "ALARM"
   },
   "first_alert_median": null,
-  "first_alert_wettest": "2026-12-20",
+  "first_alert_wettest": "2026-12-21",
   "official_latest": null,
   "series": [
-   {
-    "date": "2026-10-14",
-    "q": 59.67,
-    "p75": 59.67,
-    "max": 59.81,
-    "stage": 2.41,
-    "stage_wet": 2.42,
-    "forecast": false
-   },
    {
     "date": "2026-10-15",
     "q": 67.23,
@@ -1183,137 +1174,137 @@
    },
    {
     "date": "2026-12-15",
-    "q": 157.49,
-    "p75": 157.85,
-    "max": 157.85,
-    "stage": 3.95,
-    "stage_wet": 3.95,
-    "forecast": true
-   },
-   {
-    "date": "2026-12-16",
-    "q": 155.31,
-    "p75": 155.68,
-    "max": 156.4,
-    "stage": 3.92,
-    "stage_wet": 3.93,
-    "forecast": true
-   },
-   {
-    "date": "2026-12-17",
-    "q": 144.88,
-    "p75": 146.06,
-    "max": 146.91,
-    "stage": 3.79,
-    "stage_wet": 3.81,
-    "forecast": true
-   },
-   {
-    "date": "2026-12-18",
-    "q": 134.83,
-    "p75": 137.04,
-    "max": 138.32,
-    "stage": 3.65,
+    "q": 138.64,
+    "p75": 138.64,
+    "max": 138.64,
+    "stage": 3.7,
     "stage_wet": 3.7,
     "forecast": true
    },
    {
+    "date": "2026-12-16",
+    "q": 138.0,
+    "p75": 138.0,
+    "max": 138.0,
+    "stage": 3.69,
+    "stage_wet": 3.69,
+    "forecast": true
+   },
+   {
+    "date": "2026-12-17",
+    "q": 130.83,
+    "p75": 130.83,
+    "max": 131.74,
+    "stage": 3.59,
+    "stage_wet": 3.61,
+    "forecast": true
+   },
+   {
+    "date": "2026-12-18",
+    "q": 123.17,
+    "p75": 124.03,
+    "max": 124.89,
+    "stage": 3.49,
+    "stage_wet": 3.51,
+    "forecast": true
+   },
+   {
     "date": "2026-12-19",
-    "q": 126.64,
-    "p75": 132.05,
-    "max": 140.25,
-    "stage": 3.54,
-    "stage_wet": 3.72,
+    "q": 117.3,
+    "p75": 119.5,
+    "max": 123.74,
+    "stage": 3.4,
+    "stage_wet": 3.49,
     "forecast": true
    },
    {
     "date": "2026-12-20",
-    "q": 122.03,
-    "p75": 135.77,
-    "max": 161.55,
-    "stage": 3.47,
-    "stage_wet": 4.0,
+    "q": 114.08,
+    "p75": 122.31,
+    "max": 148.62,
+    "stage": 3.35,
+    "stage_wet": 3.83,
     "forecast": true
    },
    {
     "date": "2026-12-21",
-    "q": 120.9,
-    "p75": 147.25,
-    "max": 199.45,
-    "stage": 3.45,
-    "stage_wet": 4.45,
+    "q": 114.88,
+    "p75": 136.56,
+    "max": 181.81,
+    "stage": 3.37,
+    "stage_wet": 4.25,
     "forecast": true
    },
    {
     "date": "2026-12-22",
-    "q": 122.88,
-    "p75": 158.04,
-    "max": 232.35,
-    "stage": 3.48,
-    "stage_wet": 4.81,
+    "q": 116.49,
+    "p75": 147.08,
+    "max": 227.56,
+    "stage": 3.39,
+    "stage_wet": 4.76,
     "forecast": true
    },
    {
     "date": "2026-12-23",
-    "q": 129.32,
-    "p75": 172.99,
-    "max": 282.14,
-    "stage": 3.57,
-    "stage_wet": 5.11,
+    "q": 119.23,
+    "p75": 152.82,
+    "max": 305.2,
+    "stage": 3.43,
+    "stage_wet": 5.23,
     "forecast": true
    },
    {
     "date": "2026-12-24",
-    "q": 134.21,
-    "p75": 197.39,
-    "max": 443.63,
-    "stage": 3.64,
-    "stage_wet": 5.85,
+    "q": 120.06,
+    "p75": 162.5,
+    "max": 333.19,
+    "stage": 3.44,
+    "stage_wet": 5.37,
     "forecast": true
    },
    {
     "date": "2026-12-25",
-    "q": 131.13,
-    "p75": 219.82,
-    "max": 446.71,
-    "stage": 3.6,
-    "stage_wet": 5.86,
+    "q": 116.22,
+    "p75": 172.0,
+    "max": 334.74,
+    "stage": 3.38,
+    "stage_wet": 5.38,
     "forecast": true
    },
    {
     "date": "2026-12-26",
-    "q": 123.74,
-    "p75": 249.33,
-    "max": 529.88,
-    "stage": 3.49,
-    "stage_wet": 6.17,
+    "q": 110.69,
+    "p75": 189.13,
+    "max": 355.45,
+    "stage": 3.3,
+    "stage_wet": 5.47,
     "forecast": true
    },
    {
     "date": "2026-12-27",
-    "q": 116.76,
-    "p75": 273.17,
-    "max": 557.47,
-    "stage": 3.39,
-    "stage_wet": 6.26,
+    "q": 105.91,
+    "p75": 201.01,
+    "max": 393.46,
+    "stage": 3.23,
+    "stage_wet": 5.64,
     "forecast": true
    },
    {
     "date": "2026-12-28",
-    "q": 110.94,
-    "p75": 273.82,
-    "max": 541.0,
-    "stage": 3.31,
-    "stage_wet": 6.21,
+    "q": 101.57,
+    "p75": 221.6,
+    "max": 404.51,
+    "stage": 3.16,
+    "stage_wet": 5.69,
     "forecast": true
    },
    {
     "date": "2026-12-29",
-    "q": 111.2,
-    "p75": 145.39,
-    "max": 217.27,
-    "stage": 3.31,
-    "stage_wet": 4.65,
+    "q": 98.31,
+    "p75": 219.3,
+    "max": 399.87,
+    "stage": 3.11,
+    "stage_wet": 5.67,
     "forecast": true
    },
    {
@@ -1431,6 +1422,15 @@
     "max": 259.02,
     "stage": 2.77,
     "stage_wet": 4.98,
+    "forecast": true
+   },
+   {
+    "date": "2027-01-12",
+    "q": 73.47,
+    "p75": 113.75,
+    "max": 269.4,
+    "stage": 2.68,
+    "stage_wet": 5.04,
     "forecast": true
    }
   ]
@@ -1654,7 +1654,7 @@
  ],
  "gauge_readings": [],
  "health": {
-  "checked": "2026-12-14T00:34+03:00",
+  "checked": "2026-12-14T17:02+03:00",
   "open_meteo_rain": "ok",
   "glofas_river": "ok",
   "nasa_gibs_modis_flood": "ok"
