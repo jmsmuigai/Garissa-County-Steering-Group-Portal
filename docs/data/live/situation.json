@@ -1,5 +1,5 @@
 {
- "issued": "2026-12-20T00:16+03:00",
+ "issued": "2026-12-20T02:55+03:00",
  "level": "WATCH",
  "headline": {
   "en": "WATCH: The rains reached Garissa on the night of Thursday 12 November. 1 mm fell on Garissa in the last 3 days (8 mm on 2 Dec). The River Tana is falling – flow is 1.7× its dry early-October level. Indicative Garissa gauge ~3.39 m now, ~3.39 m by 20 Dec (wettest run 5.51 m).",
@@ -1639,7 +1639,7 @@
  ],
  "gauge_readings": [],
  "health": {
-  "checked": "2026-12-20T00:16+03:00",
+  "checked": "2026-12-20T02:55+03:00",
   "open_meteo_rain": "ok",
   "glofas_river": "ok",
   "nasa_gibs_modis_flood": "ok"
