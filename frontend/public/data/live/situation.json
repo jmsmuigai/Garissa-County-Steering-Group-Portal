@@ -1,10 +1,10 @@
 {
- "issued": "2026-12-24T21:43+03:00",
+ "issued": "2026-12-25T04:19+03:00",
  "level": "WATCH",
  "headline": {
-  "en": "WATCH: The rains reached Garissa on the night of Thursday 12 November. 1 mm fell on Garissa in the last 3 days (4 mm on 6 Dec). The River Tana is falling – flow is 1.7× its dry early-October level. Indicative Garissa gauge ~3.37 m now, ~3.37 m by 24 Dec (wettest run 5.75 m).",
-  "sw": "WATCH: Mvua zilifika Garissa usiku wa Alhamisi 12 Novemba. Mvua ya mm 1 imenyesha Garissa siku 3 zilizopita. Mto Tana unazidi kupanda – kiwango cha kipimo cha Garissa kinakadiriwa mita 3.37 sasa na mita 3.37 kufikia 24 Dec.",
-  "so": "WATCH: Roobabku waxay gaareen Garissa habeenkii Khamiista 12 Nofeembar. 1 mm roob ah ayaa ka da'ay Garissa 3dii maalmood ee la soo dhaafay. Webiga Tana wuu sii kacayaa – cabbirka Garissa qiyaastii 3.37 m hadda, 3.37 m ilaa 24 Dec."
+  "en": "WATCH: The rains reached Garissa on the night of Thursday 12 November. 2 mm fell on Garissa in the last 3 days (4 mm on 6 Dec). The River Tana is falling – flow is 1.6× its dry early-October level. Indicative Garissa gauge ~3.32 m now, ~3.32 m by 25 Dec (wettest run 5.75 m).",
+  "sw": "WATCH: Mvua zilifika Garissa usiku wa Alhamisi 12 Novemba. Mvua ya mm 2 imenyesha Garissa siku 3 zilizopita. Mto Tana unazidi kupanda – kiwango cha kipimo cha Garissa kinakadiriwa mita 3.32 sasa na mita 3.32 kufikia 25 Dec.",
+  "so": "WATCH: Roobabku waxay gaareen Garissa habeenkii Khamiista 12 Nofeembar. 2 mm roob ah ayaa ka da'ay Garissa 3dii maalmood ee la soo dhaafay. Webiga Tana wuu sii kacayaa – cabbirka Garissa qiyaastii 3.32 m hadda, 3.32 m ilaa 25 Dec."
  },
  "actions": [
   "Riverine farmers: move pumps, generators and livestock off the floodplain now – do not wait for the river to reach 4 m.",
@@ -14,7 +14,6 @@
  ],
  "rain": {
   "dates": [
-   "2026-12-03",
    "2026-12-04",
    "2026-12-05",
    "2026-12-06",
@@ -44,12 +43,12 @@
    "2026-12-30",
    "2026-12-31",
    "2027-01-01",
-   "2027-01-02"
+   "2027-01-02",
+   "2027-01-03"
   ],
   "today_index": 21,
   "series": {
    "garissa": [
-    1.2,
     0.3,
     0.4,
     3.8,
@@ -70,19 +69,19 @@
     0.1,
     0.0,
     0.7,
-    1.7,
-    1.5,
-    2.9,
-    0.3,
-    0.0,
-    0.3,
+    0.8,
+    3.3,
+    0.9,
+    1.6,
     0.0,
     0.0,
-    4.2,
-    5.4
+    0.0,
+    3.8,
+    9.4,
+    0.6,
+    0.0
    ],
    "dadaab": [
-    0.1,
     0.0,
     2.4,
     3.1,
@@ -103,19 +102,19 @@
     0.0,
     0.0,
     0.0,
-    0.2,
-    3.2,
-    1.1,
     0.0,
-    0.0,
+    2.3,
+    1.3,
     0.3,
+    0.0,
+    0.0,
+    0.0,
+    7.2,
+    6.0,
     0.6,
-    1.2,
-    1.8,
-    3.6
+    0.0
    ],
    "hulugho": [
-    1.2,
     0.3,
     0.0,
     3.3,
@@ -136,19 +135,19 @@
     0.0,
     0.4,
     1.4,
-    1.5,
-    6.6,
-    10.2,
+    1.4,
+    12.9,
+    4.4,
+    2.9,
+    0.3,
     1.2,
+    0.0,
+    8.4,
+    2.4,
     1.2,
-    0.9,
-    0.0,
-    0.0,
-    3.0,
-    7.2
+    1.2
    ],
    "masalani": [
-    1.3,
     0.4,
     0.0,
     1.9,
@@ -169,19 +168,19 @@
     0.6,
     0.7,
     0.5,
-    5.1,
-    4.2,
-    11.7,
-    2.5,
+    3.9,
+    10.4,
+    10.0,
+    6.1,
     0.3,
     0.0,
-    0.6,
+    0.0,
     0.0,
     4.2,
-    4.8
+    1.2,
+    1.8
    ],
    "bura": [
-    0.2,
     0.5,
     0.0,
     1.8,
@@ -202,19 +201,19 @@
     0.1,
     0.0,
     1.0,
-    1.7,
-    6.1,
-    5.7,
-    1.6,
-    0.6,
+    1.3,
+    13.4,
+    3.5,
+    0.7,
     0.0,
     0.0,
     0.0,
     1.8,
-    3.6
+    6.6,
+    1.2,
+    0.6
    ],
    "modogashe": [
-    8.6,
     5.4,
     0.4,
     3.2,
@@ -235,19 +234,19 @@
     0.0,
     0.0,
     0.1,
-    0.1,
-    0.8,
-    0.5,
-    0.0,
-    0.0,
     0.0,
     0.6,
+    1.4,
+    0.2,
     0.0,
-    3.2,
-    15.4
+    0.3,
+    0.6,
+    6.6,
+    7.2,
+    0.6,
+    0.0
    ],
    "embu": [
-    3.0,
     0.5,
     0.1,
     0.4,
@@ -268,19 +267,19 @@
     1.4,
     0.5,
     1.6,
-    0.1,
-    3.0,
-    4.3,
-    1.2,
-    0.3,
+    0.2,
+    5.3,
+    6.0,
+    4.0,
+    0.8,
     0.0,
     0.0,
-    0.0,
-    2.4,
-    5.0
+    1.6,
+    4.4,
+    1.8,
+    0.6
    ],
    "meru": [
-    6.8,
     2.4,
     0.5,
     3.4,
@@ -301,19 +300,19 @@
     2.0,
     2.6,
     3.3,
-    3.0,
-    5.2,
-    9.5,
-    3.5,
-    7.2,
+    3.7,
+    6.7,
+    10.3,
+    8.5,
+    3.1,
     0.0,
-    0.0,
-    3.0,
+    0.3,
     3.8,
-    16.8
+    12.6,
+    7.0,
+    4.8
    ],
    "nyeri": [
-    3.6,
     0.4,
     1.6,
     2.9,
@@ -334,19 +333,19 @@
     1.6,
     1.9,
     1.8,
-    10.6,
-    10.4,
-    25.5,
-    3.8,
-    2.5,
-    0.5,
-    0.0,
+    6.5,
+    18.0,
+    29.3,
+    13.2,
+    2.6,
+    2.2,
+    0.9,
     1.4,
-    2.4,
-    7.8
+    4.8,
+    5.4,
+    6.8
    ],
    "masinga": [
-    1.3,
     0.6,
     0.5,
     0.8,
@@ -367,19 +366,19 @@
     0.3,
     0.1,
     0.9,
-    1.6,
-    4.5,
-    9.9,
-    4.9,
-    1.0,
+    1.5,
+    21.8,
+    8.7,
+    8.9,
+    2.1,
     0.0,
-    0.0,
-    0.0,
-    2.8,
-    6.0
+    0.6,
+    0.6,
+    10.4,
+    4.8,
+    2.2
    ],
    "nanyuki": [
-    3.3,
     0.1,
     0.1,
     3.3,
@@ -400,15 +399,16 @@
     0.0,
     0.0,
     0.1,
-    2.8,
-    1.4,
-    3.1,
-    1.5,
+    2.2,
+    2.3,
+    4.1,
+    2.1,
+    0.0,
     0.0,
     0.0,
     0.6,
-    1.2,
-    1.8,
+    2.4,
+    4.8,
     2.4
    ]
   },
@@ -418,12 +418,12 @@
     "zone": "Garissa",
     "lat": -0.4532,
     "lon": 39.6461,
-    "last24": 0.7,
-    "last72": 0.8,
-    "last7d": 2.0,
-    "last21d": 18.0,
-    "next3d": 6.1,
-    "next10d": 16.3,
+    "last24": 0.8,
+    "last72": 1.5,
+    "last7d": 2.8,
+    "last21d": 17.6,
+    "next3d": 5.8,
+    "next10d": 19.6,
     "max_day": [
      3.8,
      "2026-12-06"
@@ -436,10 +436,10 @@
     "lon": 40.3092,
     "last24": 0.0,
     "last72": 0,
-    "last7d": 2.8,
-    "last21d": 14.6,
-    "next3d": 4.5,
-    "next10d": 12.0,
+    "last7d": 0.9,
+    "last21d": 14.5,
+    "next3d": 3.9,
+    "next10d": 17.7,
     "max_day": [
      3.1,
      "2026-12-06"
@@ -451,11 +451,11 @@
     "lat": -1.0833,
     "lon": 41.0167,
     "last24": 1.4,
-    "last72": 1.8,
-    "last7d": 10.0,
-    "last21d": 38.0,
-    "next3d": 18.3,
-    "next10d": 31.8,
+    "last72": 3.2,
+    "last7d": 7.8,
+    "last21d": 38.2,
+    "next3d": 20.2,
+    "next10d": 34.9,
     "max_day": [
      11.4,
      "2026-12-09"
@@ -466,12 +466,12 @@
     "zone": "Lower Tana",
     "lat": -1.6963,
     "lon": 40.1653,
-    "last24": 0.5,
-    "last72": 1.8,
-    "last7d": 5.9,
-    "last21d": 30.9,
-    "next3d": 21.0,
-    "next10d": 33.4,
+    "last24": 3.9,
+    "last72": 5.1,
+    "last7d": 9.0,
+    "last21d": 33.5,
+    "next3d": 26.5,
+    "next10d": 34.0,
     "max_day": [
      7.6,
      "2026-12-07"
@@ -482,12 +482,12 @@
     "zone": "Lower Tana",
     "lat": -1.1,
     "lon": 39.95,
-    "last24": 1.0,
-    "last72": 1.1,
-    "last7d": 3.9,
-    "last21d": 27.6,
-    "next3d": 13.5,
-    "next10d": 21.1,
+    "last24": 1.3,
+    "last72": 2.3,
+    "last7d": 4.2,
+    "last21d": 28.7,
+    "next3d": 17.6,
+    "next10d": 27.8,
     "max_day": [
      9.1,
      "2026-12-12"
@@ -498,15 +498,15 @@
     "zone": "Lagh Dera",
     "lat": 0.744,
     "lon": 39.1844,
-    "last24": 0.1,
+    "last24": 0.0,
     "last72": 0.1,
-    "last7d": 0.7,
-    "last21d": 24.4,
-    "next3d": 1.4,
-    "next10d": 20.6,
+    "last7d": 0.6,
+    "last21d": 15.8,
+    "next3d": 2.2,
+    "next10d": 17.5,
     "max_day": [
-     8.6,
-     "2026-12-03"
+     5.4,
+     "2026-12-04"
     ]
    },
    "embu": {
@@ -514,12 +514,12 @@
     "zone": "Seven Forks catchment",
     "lat": -0.5388,
     "lon": 37.4596,
-    "last24": 1.6,
-    "last72": 3.5,
-    "last7d": 15.5,
-    "last21d": 38.2,
-    "next3d": 7.4,
-    "next10d": 16.3,
+    "last24": 0.2,
+    "last72": 2.3,
+    "last7d": 10.5,
+    "last21d": 35.4,
+    "next3d": 15.3,
+    "next10d": 24.5,
     "max_day": [
      5.7,
      "2026-12-18"
@@ -530,12 +530,12 @@
     "zone": "Seven Forks catchment",
     "lat": 0.0463,
     "lon": 37.6559,
-    "last24": 3.3,
-    "last72": 7.9,
-    "last7d": 32.6,
-    "last21d": 80.2,
-    "next3d": 17.7,
-    "next10d": 52.0,
+    "last24": 3.7,
+    "last72": 9.6,
+    "last7d": 28.7,
+    "last21d": 77.1,
+    "next3d": 25.5,
+    "next10d": 57.1,
     "max_day": [
      9.0,
      "2026-12-07"
@@ -546,12 +546,12 @@
     "zone": "Seven Forks catchment",
     "lat": -0.4201,
     "lon": 36.9476,
-    "last24": 1.8,
-    "last72": 5.3,
-    "last7d": 19.1,
-    "last21d": 50.4,
-    "next3d": 46.5,
-    "next10d": 64.9,
+    "last24": 6.5,
+    "last72": 10.2,
+    "last7d": 23.0,
+    "last21d": 53.3,
+    "next3d": 60.5,
+    "next10d": 84.6,
     "max_day": [
      7.3,
      "2026-12-09"
@@ -562,12 +562,12 @@
     "zone": "Seven Forks catchment",
     "lat": -0.8869,
     "lon": 37.5977,
-    "last24": 0.9,
-    "last72": 1.3,
-    "last7d": 18.1,
-    "last21d": 67.4,
-    "next3d": 16.0,
-    "next10d": 30.7,
+    "last24": 1.5,
+    "last72": 2.5,
+    "last7d": 16.5,
+    "last21d": 67.6,
+    "next3d": 39.4,
+    "next10d": 60.1,
     "max_day": [
      13.8,
      "2026-12-11"
@@ -578,20 +578,20 @@
     "zone": "Ewaso Ng'iro",
     "lat": 0.0167,
     "lon": 37.0667,
-    "last24": 0.1,
-    "last72": 0.1,
-    "last7d": 10.9,
-    "last21d": 30.1,
-    "next3d": 7.3,
-    "next10d": 14.8,
+    "last24": 2.2,
+    "last72": 2.3,
+    "last7d": 12.6,
+    "last21d": 29.0,
+    "next3d": 8.5,
+    "next10d": 18.7,
     "max_day": [
      7.1,
      "2026-12-11"
     ]
    }
   },
-  "catchment_last7d": 21.3,
-  "catchment_next10d": 41.0,
+  "catchment_last7d": 19.7,
+  "catchment_next10d": 56.6,
   "garissa_state": "DRY"
  },
  "river": {
@@ -599,18 +599,18 @@
    -0.47499847,
    39.575012
   ],
-  "q_now": 115.4,
-  "q_7days_ago": 133.6,
-  "q_baseline_early_oct": 69.2,
-  "ratio_to_baseline": 1.7,
+  "q_now": 111.7,
+  "q_7days_ago": 126.6,
+  "q_baseline_early_oct": 72.0,
+  "ratio_to_baseline": 1.6,
   "trend": "falling",
-  "pct_change_7d": -14,
-  "indicative_stage_now": 3.37,
+  "pct_change_7d": -12,
+  "indicative_stage_now": 3.32,
   "indicative_level_now": "WATCH",
   "peak_median": {
-   "date": "2026-12-24",
-   "q": 115.4,
-   "stage": 3.37,
+   "date": "2026-12-25",
+   "q": 111.7,
+   "stage": 3.32,
    "level": "WATCH"
   },
   "peak_wettest": {
@@ -623,15 +623,6 @@
   "first_alert_wettest": "2026-12-29",
   "official_latest": null,
   "series": [
-   {
-    "date": "2026-10-25",
-    "q": 71.78,
-    "p75": 71.78,
-    "max": 71.95,
-    "stage": 2.65,
-    "stage_wet": 2.65,
-    "forecast": false
-   },
    {
     "date": "2026-10-26",
     "q": 68.82,
@@ -1179,7 +1170,7 @@
     "max": 111.72,
     "stage": 3.32,
     "stage_wet": 3.32,
-    "forecast": true
+    "forecast": false
    },
    {
     "date": "2026-12-26",
@@ -1432,6 +1423,15 @@
     "stage": 2.48,
     "stage_wet": 5.52,
     "forecast": true
+   },
+   {
+    "date": "2027-01-23",
+    "q": 70.12,
+    "p75": 99.71,
+    "max": 337.84,
+    "stage": 2.62,
+    "stage_wet": 5.39,
+    "forecast": true
    }
   ]
  },
@@ -1439,33 +1439,29 @@
   "product": "NASA LANCE MODIS Combined Flood (3-day) via GIBS",
   "days": [
    {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "available": true,
     "water_km2": 0,
     "recurring_km2": 0,
     "flood_km2": 0,
-    "cloud_pct": 87,
+    "cloud_pct": 93,
     "county_km2": 45468
    },
    {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "available": true,
     "water_km2": 0,
     "recurring_km2": 0,
     "flood_km2": 0,
-    "cloud_pct": 67,
+    "cloud_pct": 100,
     "county_km2": 45468
    },
    {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "available": false
    },
    {
-    "date": "2026-12-19",
-    "available": false
-   },
-   {
-    "date": "2026-12-21",
+    "date": "2026-12-20",
     "available": false
    },
    {
@@ -1475,15 +1471,19 @@
    {
     "date": "2026-12-23",
     "available": false
+   },
+   {
+    "date": "2026-12-24",
+    "available": false
    }
   ],
   "latest": {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "available": true,
    "water_km2": 0,
    "recurring_km2": 0,
    "flood_km2": 0,
-   "cloud_pct": 67,
+   "cloud_pct": 100,
    "county_km2": 45468
   },
   "note": "Clouds hide most of the county – optical satellites cannot see the floods; use radar (Sentinel-1) via Copernicus EMS / UNOSAT for flood extents."
@@ -1629,7 +1629,7 @@
  ],
  "gauge_readings": [],
  "health": {
-  "checked": "2026-12-24T21:43+03:00",
+  "checked": "2026-12-25T04:19+03:00",
   "open_meteo_rain": "ok",
   "glofas_river": "ok",
   "nasa_gibs_modis_flood": "ok"
